@@ -1,0 +1,4 @@
+waldiez
+pandas
+openpyxl
+jupyter

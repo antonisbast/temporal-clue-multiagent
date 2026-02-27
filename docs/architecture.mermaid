@@ -1,0 +1,15 @@
+graph LR
+    UP["🧑 User Proxy"] -->|puzzle text| GM["⚙️ Group Manager"]
+    GM -->|round-robin| EA["📋 Evidence Analyst<br/><i>qwen2.5-7b-instruct</i>"]
+    EA -->|structured data| DET["🔍 Detective<br/><i>llama-3.3-70b-instruct</i>"]
+    DET -->|"calls once"| TOOL["🛠️ get_room_adjacencies"]
+    TOOL -->|adjacency map| DET
+    DET -->|reasoning + answers| FA["📝 Format Agent<br/><i>qwen2.5-7b-instruct</i>"]
+    FA -->|"{'A': 'Kitchen', ...}"| UP
+
+    style UP fill:#1E293B,stroke:#94A3B8,color:#FFFFFF
+    style GM fill:#8B5CF6,stroke:#8B5CF6,color:#FFFFFF
+    style EA fill:#1E293B,stroke:#3B82F6,color:#FFFFFF
+    style DET fill:#1E293B,stroke:#8B5CF6,color:#FFFFFF
+    style FA fill:#1E293B,stroke:#10B981,color:#FFFFFF
+    style TOOL fill:#0F172A,stroke:#F59E0B,color:#F59E0B

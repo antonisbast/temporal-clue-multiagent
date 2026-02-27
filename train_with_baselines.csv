@@ -1,0 +1,1158 @@
+question,baseline_answer,ground_truth
+"On a dark winter night, wealthy and enigmatic Mr. John Q. Boddy hosted a small, but lavish, dinner party for some of his closest associates. However, the night ended in tragedy when Mr. Boddy was found dead in one of the rooms of Tudor Mansion in the early hours of the morning. The following persons of interest have been identified as suspects:
+
+• Mr. Green
+• Monsieur Brunette
+• Mrs. White
+• Professor Plum
+
+And the following weapons were found on the premises:
+
+• Lead Pipe
+• Rope
+• Knife
+• Candlestick
+
+The murder could only have occured in one of the following rooms:
+
+1. Carriage House
+2. Gazebo
+3. Study
+4. Cloak Room
+5. Fountain
+6. Ballroom
+
+The rooms are laid out as follows:
+
+  N N N  
+W 1|2|3 E
+W 4|5|6 E
+  S S S  
+
+The exact time of the murder is a bit uncertain, but it has been narrowed down to one of the following times:
+
+• 11:00 PM
+• 11:15 PM
+• 11:30 PM
+• 11:45 PM
+• 12:00 AM
+• 12:15 AM
+• 12:30 AM
+• 12:45 AM
+
+At every time the suspects and Mr. Boddy either stayed in their current room or moved to an orthogonally adjacent room (north, south, east, or west). Weapons could be moved by suspects between rooms as well.
+
+Each suspect uniquely had one of the following possible motives for killing Mr. Boddy:
+
+• Revenge
+• Power
+• Betrayal
+• Hatred
+
+For the murder to occur, the murderer and Mr. Boddy must have been alone in a room with at least one weapon at some point in the night. Any clue about Mr. Boddy's whereabouts should be read as ""Mr. Boddy (dead or alive) ...""
+
+The available clues are as follows:
+
+- Mrs. White was in the Ballroom at 11:00 PM
+- Monsieur Brunette was in the room just west of Mr. Green at 12:15 AM
+- The suspect motivated by Revenge moved from the Study to the Ballroom at 11:45 PM
+- The Rope was in the Study at 11:00 PM
+- The suspect motivated by Revenge was in the same room as the Knife at 12:45 AM
+- The suspect motivated by Power was in the Ballroom at 11:00 PM
+- The murderer moved from the Fountain to the Gazebo at 11:15 PM
+- Professor Plum was in the Carriage House at 12:15 AM or the suspect motivated by Betrayal was in the Ballroom at 12:15 AM
+- Mr. Green was in the same room as Mrs. White at 11:15 PM
+- Professor Plum moved from the Ballroom to the Study at 11:15 PM
+- Mrs. White was in the Ballroom at 11:30 PM
+- Mr. Green was in the same room as Mrs. White at 11:30 PM
+- The suspect motivated by Betrayal and the Rope were in the Ballroom together at least once
+- Mr. Boddy was in the room just west of the Knife at 12:00 AM
+- The Knife was in the Carriage House at 12:45 AM or the suspect motivated by Revenge was in the Ballroom at 12:30 AM
+- Monsieur Brunette moved from the Carriage House to the Gazebo at 12:15 AM
+- Mr. Boddy was in the same room as the Knife at 11:30 PM
+- The Candlestick and the Lead Pipe were in the Cloak Room together at least once
+- The suspect motivated by Betrayal was in the Ballroom at 12:45 AM or Professor Plum was at the Fountain at 12:00 AM
+- The Knife was in the Ballroom at 12:15 AM if and only if Monsieur Brunette was in the Gazebo at 12:45 AM
+- Mr. Green moved from the Ballroom to the Study at 12:00 AM
+- Monsieur Brunette moved from the Study to the Gazebo at 11:45 PM
+- Mr. Green was in the Study at 12:30 AM
+- The suspect motivated by Betrayal was in the Ballroom at 12:30 AM
+- Professor Plum was in the Ballroom at 12:00 AM
+- The Knife was in the Ballroom at 12:45 AM
+- Mr. Green was in the Study at 12:45 AM
+- Monsieur Brunette was in the Carriage House at 12:30 AM if and only if the suspect motivated by Hatred was in the Gazebo at 12:15 AM
+- The Knife was in the room just west of Mr. Green at 11:15 PM
+- The suspect motivated by Revenge was in the Ballroom at 12:15 AM
+
+Please answer the following question(s):
+
+A. Who murdered Mr. Boddy?
+B. What weapon did the murderer use?
+C. Where was the murder committed?
+D. When did the murder occur?
+E. Why did the murderer do it?
+
+And the following bonus question(s):
+
+F. Where was the suspect motivated by Revenge at 12:45 AM?
+G. Where was the suspect motivated by Betrayal at 12:15 AM?
+
+Fill out your final answers in the following format:
+
+A. SUSPECT
+B. WEAPON
+C. ROOM
+D. TIME
+E. MOTIVE
+F. ROOM
+G. ROOM
+
+Best of luck, detective.","A. Professor Plum, B. Knife, C. Ballroom, D. 12:45 AM, E. Betrayal, F. Ballroom, G. Ballroom","{'A': 'Monsieur Brunette', 'B': 'Knife', 'C': 'Fountain', 'D': '11:00 PM', 'E': 'Hatred', 'F': 'Ballroom', 'G': 'Ballroom'}"
+"On a dark winter night, wealthy and enigmatic Mr. John Q. Boddy hosted a small, but lavish, dinner party for some of his closest associates. However, the night ended in tragedy when Mr. Boddy was found dead in one of the rooms of Tudor Mansion in the early hours of the morning. The following persons of interest have been identified as suspects:
+
+• Mrs. White
+• Miss Peach
+• Mrs. Peacock
+• Sgt. Gray
+
+And the following weapons were found on the premises:
+
+• Lead Pipe
+• Knife
+• Wrench
+• Candlestick
+
+The murder could only have occured in one of the following rooms:
+
+1. Drawing Room
+2. Gazebo
+3. Trophy Room
+4. Hall
+5. Conservatory
+6. Cloak Room
+
+The rooms are laid out as follows:
+
+  N N  
+W 1|2 E
+W 3|4 E
+W 5|6 E
+  S S  
+
+The exact time of the murder is a bit uncertain, but it has been narrowed down to one of the following times:
+
+• 11:30 PM
+• 12:00 AM
+• 12:30 AM
+
+At every time the suspects and Mr. Boddy either stayed in their current room or moved to an orthogonally adjacent room (north, south, east, or west). Weapons could be moved by suspects between rooms as well.
+
+Each suspect uniquely had one of the following possible motives for killing Mr. Boddy:
+
+• Jealousy
+• Betrayal
+• Hatred
+• Pride
+
+For the murder to occur, the murderer and Mr. Boddy must have been alone in a room with at least one weapon at some point in the night. Any clue about Mr. Boddy's whereabouts should be read as ""Mr. Boddy (dead or alive) ...""
+
+The available clues are as follows:
+
+- Miss Peach was in the Conservatory at 12:30 AM if and only if the suspect motivated by Pride was in the Conservatory at 11:30 PM
+- Mr. Boddy was killed with the Wrench
+- The murderer moved the Wrench from the Cloak Room to the Hall at 12:30 AM
+- Mrs. Peacock is motivated by Jealousy
+- The Lead Pipe was in the room just north of the Knife at 11:30 PM
+- The Wrench was in the same room as the Candlestick at 12:30 AM
+- Miss Peach was in the Conservatory at 11:30 PM if and only if the Lead Pipe was in the Trophy Room at 11:30 PM
+- The suspect motivated by Jealousy was in the Conservatory at 11:30 PM
+- The murderer and the Candlestick were in the Cloak Room together at least once
+- The Candlestick was in the Conservatory at 12:00 AM or Mrs. Peacock was in the Conservatory at 12:00 AM
+- Sgt. Gray is motivated by Betrayal
+- The Lead Pipe was in the room just west of the Wrench at 12:30 AM
+- Sgt. Gray was in the Conservatory at 12:30 AM
+- Mr. Boddy was in the Drawing Room at 12:00 AM or the suspect motivated by Jealousy was in the Conservatory at 12:30 AM
+- Miss Peach was in the Conservatory at 12:00 AM
+- Sgt. Gray was in the room just south of the Lead Pipe at 11:30 PM
+- The suspect motivated by Hatred was in the Cloak Room at 11:30 PM
+- Mr. Boddy was in the Gazebo at 11:30 PM
+- The Candlestick was in the room just east of Sgt. Gray at 12:00 AM
+- Mr. Boddy was in the room just east of the Lead Pipe at 12:00 AM
+
+Please answer the following question(s):
+
+A. Who murdered Mr. Boddy?
+B. Where was the murder committed?
+C. When did the murder occur?
+D. Why did the murderer do it?
+
+And the following bonus question(s):
+
+E. Where was the Knife at 12:30 AM?
+F. Where was the Lead Pipe at 12:30 AM?
+
+Fill out your final answers in the following format:
+
+A. SUSPECT
+B. ROOM
+C. TIME
+D. MOTIVE
+E. ROOM
+F. ROOM
+
+Best of luck, detective.","A. Mrs. White, B. Drawing Room, C. 12:00 AM, D. Hatred, E. Hall, F. Closet Room","{'A': 'Mrs. White', 'B': 'Hall', 'C': '12:30 AM', 'D': 'Hatred', 'E': 'Conservatory', 'F': 'Trophy Room'}"
+"On a dark winter night, wealthy and enigmatic Mr. John Q. Boddy hosted a small, but lavish, dinner party for some of his closest associates. However, the night ended in tragedy when Mr. Boddy was found dead in one of the rooms of Tudor Mansion in the early hours of the morning. The following persons of interest have been identified as suspects:
+
+• Mrs. White
+• Madame Rose
+• Mr. Green
+• Mrs. Peacock
+• Colonel Mustard
+• Professor Plum
+• Miss Scarlet
+• Monsieur Brunette
+• Miss Peach
+• Sgt. Gray
+
+And the following weapons were found on the premises:
+
+• Poison
+• Candlestick
+• Knife
+• Lead Pipe
+• Wrench
+• Revolver
+• Rope
+• Horseshoe
+
+The murder could only have occured in one of the following rooms:
+
+01. Carriage House
+02. Billiard Room
+03. Lounge
+04. Hall
+05. Trophy Room
+06. Gazebo
+07. Ballroom
+08. Drawing Room
+09. Kitchen
+10. Fountain
+11. Courtyard
+12. Studio
+13. Conservatory
+
+The rooms are laid out as follows:
+
+  NN NN NN NN  
+W 01|02|03|04 E
+W 05|06|07|08 E
+W 09|10|11|12 E
+W 13|-|-|- E
+  SS SS SS SS  
+
+The exact time of the murder is a bit uncertain, but it has been narrowed down to one of the following times:
+
+• 11:45 PM
+• 12:00 AM
+
+At every time the suspects and Mr. Boddy either stayed in their current room or moved to an orthogonally adjacent room (north, south, east, or west). Weapons could be moved by suspects between rooms as well.
+
+Each suspect uniquely had one of the following possible motives for killing Mr. Boddy:
+
+• Hatred
+• Revenge
+• Ambition
+• Betrayal
+• Pride
+• Jealousy
+• Greed
+• Power
+• Fear
+• Anger
+
+For the murder to occur, the murderer and Mr. Boddy must have been alone in a room with at least one weapon at some point in the night. Any clue about Mr. Boddy's whereabouts should be read as ""Mr. Boddy (dead or alive) ...""
+
+The available clues are as follows:
+
+- The suspect motivated by Greed was in the Conservatory at 12:00 AM
+- Professor Plum was in the Billiard Room at 11:45 PM or Monsieur Brunette was in the Billiard Room at 11:45 PM
+- Miss Scarlet was in the Conservatory at 12:00 AM or the suspect motivated by Ambition was in the Ballroom at 11:45 PM
+- The Revolver was in the Drawing Room at 11:45 PM
+- The suspect motivated by Jealousy was in the Gazebo at 12:00 AM
+- Miss Scarlet was in the room just east of the Rope at 11:45 PM
+- The murderer was at the Fountain at 12:00 AM
+- The suspect motivated by Power was in the same room as the Candlestick at 11:45 PM
+- The suspect motivated by Betrayal was in the same room as the Revolver at 11:45 PM
+- Colonel Mustard was in the Conservatory at 11:45 PM
+- The suspect motivated by Pride moved from the Studio to the Drawing Room at 12:00 AM
+- The Horseshoe was in the room just north of the Wrench at 12:00 AM
+- The suspect motivated by Revenge was in the Courtyard at 11:45 PM or the Lead Pipe was in the Drawing Room at 12:00 AM
+- The Poison was in the Kitchen at 12:00 AM if and only if the suspect motivated by Power was in the Billiard Room at 12:00 AM
+- The suspect motivated by Jealousy was in the Billiard Room at 11:45 PM or the suspect motivated by Hatred was in the Kitchen at 11:45 PM
+- Mrs. Peacock was in the same room as the Poison at 12:00 AM
+- Madame Rose moved from the Courtyard to the Ballroom at 12:00 AM
+- The Lead Pipe was in the Carriage House at 12:00 AM
+- Miss Peach is motivated by Anger
+- Sgt. Gray was in the Drawing Room at 12:00 AM
+- The Horseshoe was in the room just south of the Knife at 12:00 AM
+- The suspect motivated by Anger was in the Gazebo at 12:00 AM
+- The Candlestick was in the room just north of Monsieur Brunette at 11:45 PM
+- Mr. Boddy was murdered at 11:45 PM
+- Mr. Green is motivated by Pride
+- The suspect motivated by Anger was in the Gazebo at 11:45 PM
+- Mrs. White and the Wrench were at the Fountain together at least once
+- The murderer and Mr. Boddy were at the Fountain together at least once
+- Miss Scarlet moved from the Ballroom to the Drawing Room at 12:00 AM
+- The suspect motivated by Ambition was in the Hall at 11:45 PM or Mrs. Peacock was in the Kitchen at 12:00 AM
+
+Please answer the following question(s):
+
+A. Who murdered Mr. Boddy?
+B. What weapon did the murderer use?
+C. Where was the murder committed?
+D. Why did the murderer do it?
+
+And the following bonus question(s):
+
+E. Where was the Candlestick at 12:00 AM?
+F. Who is motivated by Jealousy?
+G. Where was the suspect motivated by Greed at 11:45 PM?
+H. Where was the suspect motivated by Hatred at 11:45 PM?
+
+Fill out your final answers in the following format:
+
+A. SUSPECT
+B. WEAPON
+C. ROOM
+D. MOTIVE
+E. ROOM
+F. SUSPECT
+G. ROOM
+H. ROOM
+
+Best of luck, detective.","A. Colonel Mustard, B. Revolver, C. Fountain, D. Betrayal, E. Drawing Room, F. Colonel Mustard, G. Conservatory, H. Kitchen","{'A': 'Mrs. White', 'B': 'Wrench', 'C': 'Fountain', 'D': 'Fear', 'E': 'Billiard Room', 'F': 'Monsieur Brunette', 'G': 'Conservatory', 'H': 'Kitchen'}"
+"On a dark winter night, wealthy and enigmatic Mr. John Q. Boddy hosted a small, but lavish, dinner party for some of his closest associates. However, the night ended in tragedy when Mr. Boddy was found dead in one of the rooms of Tudor Mansion in the early hours of the morning. The following persons of interest have been identified as suspects:
+
+• Miss Scarlet
+• Madame Rose
+• Sgt. Gray
+• Miss Peach
+• Mr. Green
+
+And the following weapons were found on the premises:
+
+• Poison
+• Knife
+• Wrench
+• Horseshoe
+• Revolver
+
+The murder could only have occured in one of the following rooms:
+
+1. Conservatory
+2. Dining Room
+3. Study
+4. Library
+5. Lounge
+
+The rooms are laid out as follows:
+
+  N N N  
+W 1|2|3 E
+W 4|5|- E
+  S S S  
+
+The exact time of the murder is a bit uncertain, but it has been narrowed down to one of the following times:
+
+• 09:00 PM
+• 10:00 PM
+• 11:00 PM
+• 12:00 AM
+• 01:00 AM
+
+At every time the suspects and Mr. Boddy either stayed in their current room or moved to an orthogonally adjacent room (north, south, east, or west). Weapons could be moved by suspects between rooms as well.
+
+Each suspect uniquely had one of the following possible motives for killing Mr. Boddy:
+
+• Anger
+• Betrayal
+• Fear
+• Hatred
+• Power
+
+For the murder to occur, the murderer and Mr. Boddy must have been alone in a room with at least one weapon at some point in the night. Any clue about Mr. Boddy's whereabouts should be read as ""Mr. Boddy (dead or alive) ...""
+
+The available clues are as follows:
+
+- The murderer was in the Dining Room at 11:00 PM if and only if the Horseshoe was in the Lounge at 09:00 PM
+- Madame Rose moved from the Library to the Conservatory at 10:00 PM
+- The Knife was in the Dining Room at 09:00 PM
+- Miss Peach was in the Study at 10:00 PM
+- Mr. Boddy was in the Lounge at 10:00 PM or the Wrench was in the Conservatory at 12:00 AM
+- Mr. Green moved the Knife from the Library to the Lounge at 01:00 AM
+- Mr. Boddy was in the room just east of Madame Rose at 01:00 AM
+- Miss Scarlet was in the Dining Room at 10:00 PM if and only if Sgt. Gray was in the Lounge at 10:00 PM
+- Mr. Boddy was in the same room as Sgt. Gray at 01:00 AM
+- Madame Rose was in the room just north of the Wrench at 10:00 PM
+- The Revolver was in the same room as the Poison at 09:00 PM
+- Mr. Green moved the Horseshoe from the Lounge to the Library at 12:00 AM
+- The suspect motivated by Fear was in the Lounge at 09:00 PM if and only if Sgt. Gray was in the Dining Room at 12:00 AM
+- The suspect motivated by Power moved the Wrench from the Library to the Lounge at 01:00 AM
+- Miss Scarlet was in the Lounge at 09:00 PM or the Wrench was in the Conservatory at 10:00 PM
+- Mr. Green was in the room just east of the Revolver at 09:00 PM
+- Sgt. Gray was in the same room as the Horseshoe at 10:00 PM
+- The Revolver was in the room just west of Miss Scarlet at 12:00 AM
+- Miss Scarlet was in the Lounge at 09:00 PM if and only if the suspect motivated by Anger was in the Dining Room at 09:00 PM
+- The Revolver was in the Lounge at 12:00 AM or Mr. Boddy was in the Lounge at 09:00 PM
+- Miss Scarlet was in the room just east of Madame Rose at 11:00 PM
+- The Horseshoe was in the room just south of Sgt. Gray at 01:00 AM
+- The suspect motivated by Power moved the Knife from the Dining Room to the Lounge at 11:00 PM
+- The suspect motivated by Power moved the Poison from the Library to the Lounge at 01:00 AM
+- The suspect motivated by Fear was in the Study at 01:00 AM or Mr. Green was in the Conservatory at 09:00 PM
+- The murderer was in the same room as the Poison at 10:00 PM
+- The suspect motivated by Hatred was in the Conservatory at 12:00 AM
+- The murder weapon was in the Lounge at 01:00 AM or the murder weapon was in the Lounge at 12:00 AM
+- Mr. Green was in the same room as Miss Peach at 09:00 PM
+
+Please answer the following question(s):
+
+A. Who murdered Mr. Boddy?
+B. What weapon did the murderer use?
+C. Where was the murder committed?
+D. When did the murder occur?
+E. Why did the murderer do it?
+
+And the following bonus question(s):
+
+F. Where was the suspect motivated by Betrayal at 12:00 AM?
+G. Where was the Wrench at 12:00 AM?
+H. Where was Madame Rose at 12:00 AM?
+
+Fill out your final answers in the following format:
+
+A. SUSPECT
+B. WEAPON
+C. ROOM
+D. TIME
+E. MOTIVE
+F. ROOM
+G. ROOM
+H. ROOM
+
+Best of luck, detective.","A. Miss Scarlet, B. Revolver, C. Lounge, D. 12:00 AM, E. Hatred, F. Not explicitly stated, G. Conservatory, H. Conservatory","{'A': 'Miss Scarlet', 'B': 'Revolver', 'C': 'Dining Room', 'D': '11:00 PM', 'E': 'Fear', 'F': 'Dining Room', 'G': 'Library', 'H': 'Conservatory'}"
+"On a dark winter night, wealthy and enigmatic Mr. John Q. Boddy hosted a small, but lavish, dinner party for some of his closest associates. However, the night ended in tragedy when Mr. Boddy was found dead in one of the rooms of Tudor Mansion in the early hours of the morning. The following persons of interest have been identified as suspects:
+
+• Miss Peach
+• Mr. Green
+• Professor Plum
+• Sgt. Gray
+• Mrs. White
+• Colonel Mustard
+• Miss Scarlet
+• Monsieur Brunette
+• Mrs. Peacock
+• Madame Rose
+
+And the following weapons were found on the premises:
+
+• Wrench
+• Rope
+• Poison
+• Candlestick
+• Knife
+• Lead Pipe
+• Horseshoe
+• Revolver
+
+The murder could only have occured in one of the following rooms:
+
+01. Carriage House
+02. Cloak Room
+03. Gazebo
+04. Drawing Room
+05. Lounge
+06. Hall
+07. Fountain
+08. Billiard Room
+09. Dining Room
+10. Studio
+11. Study
+
+The rooms are laid out as follows:
+
+  NN NN NN NN  
+W 01|02|03|04 E
+W 05|06|07|08 E
+W 09|10|11|- E
+  SS SS SS SS  
+
+The exact time of the murder is a bit uncertain, but it has been narrowed down to one of the following times:
+
+• 11:45 PM
+• 12:00 AM
+
+At every time the suspects and Mr. Boddy either stayed in their current room or moved to an orthogonally adjacent room (north, south, east, or west). Weapons could be moved by suspects between rooms as well.
+
+Each suspect uniquely had one of the following possible motives for killing Mr. Boddy:
+
+• Pride
+• Jealousy
+• Anger
+• Fear
+• Hatred
+• Revenge
+• Betrayal
+• Ambition
+• Greed
+• Power
+
+For the murder to occur, the murderer and Mr. Boddy must have been alone in a room with at least one weapon at some point in the night. Any clue about Mr. Boddy's whereabouts should be read as ""Mr. Boddy (dead or alive) ...""
+
+The available clues are as follows:
+
+- Monsieur Brunette was in the same room as Mrs. White at 12:00 AM
+- The suspect motivated by Fear moved from the Hall to the Fountain at 12:00 AM
+- Mrs. Peacock is motivated by Ambition
+- Madame Rose was in the same room as Mr. Green at 12:00 AM
+- The suspect motivated by Hatred was in the Cloak Room at 11:45 PM
+- Professor Plum was in the same room as Sgt. Gray at 11:45 PM
+- The Revolver was in the Gazebo at 12:00 AM if and only if the murder weapon was in the Billiard Room at 12:00 AM
+- Mr. Boddy was killed with the Rope
+- Mrs. Peacock moved from the Study to the Studio at 12:00 AM
+- The suspect motivated by Revenge was in the Lounge at 12:00 AM or the Candlestick was in the Gazebo at 12:00 AM
+- The Revolver was in the same room as the Lead Pipe at 12:00 AM
+- Mrs. White is motivated by Greed
+- Miss Scarlet is motivated by Betrayal
+- The Poison was in the room just north of Professor Plum at 11:45 PM
+- Monsieur Brunette was in the Cloak Room at 12:00 AM
+- The suspect motivated by Revenge moved from the Studio to the Study at 12:00 AM
+- Sgt. Gray was in the same room as Miss Peach at 12:00 AM
+- Sgt. Gray was in the room just south of the Lead Pipe at 12:00 AM
+- The suspect motivated by Anger was in the Drawing Room at 12:00 AM
+- The Knife was in the Lounge at 11:45 PM
+- The suspect motivated by Jealousy moved from the Hall to the Lounge at 12:00 AM
+- The suspect motivated by Revenge and the Horseshoe were in the Studio together at least once
+- The Candlestick and the Revolver were in the Gazebo together at least once
+- Mrs. Peacock and Miss Scarlet were in the Study together at least once
+- Mr. Green was in the same room as Madame Rose at 11:45 PM
+- Madame Rose is motivated by Power
+- The Rope was in the same room as the Wrench at 12:00 AM
+- The Horseshoe and Mrs. Peacock were in the Studio together at least once
+- Colonel Mustard was in the same room as Miss Scarlet at 12:00 AM
+- Miss Peach was at the Fountain at 12:00 AM if and only if the suspect motivated by Power was in the Drawing Room at 11:45 PM
+- The suspect motivated by Greed was in the Gazebo at 11:45 PM or Mrs. White was in the Hall at 12:00 AM
+
+Please answer the following question(s):
+
+A. Who murdered Mr. Boddy?
+B. Where was the murder committed?
+C. When did the murder occur?
+D. Why did the murderer do it?
+
+And the following bonus question(s):
+
+E. Where was the suspect motivated by Fear at 12:00 AM?
+F. Where was the suspect motivated by Pride at 12:00 AM?
+
+Fill out your final answers in the following format:
+
+A. SUSPECT
+B. ROOM
+C. TIME
+D. MOTIVE
+E. ROOM
+F. ROOM
+
+Best of luck, detective.","A. Professor Plum, B. Lounge, C. 11:45 PM, D. Anger, E. Fountain, F. Drawing Room","{'A': 'Miss Peach', 'B': 'Billiard Room', 'C': '11:45 PM', 'D': 'Pride', 'E': 'Fountain', 'F': 'Fountain'}"
+"On a dark winter night, wealthy and enigmatic Mr. John Q. Boddy hosted a small, but lavish, dinner party for some of his closest associates. However, the night ended in tragedy when Mr. Boddy was found dead in one of the rooms of Tudor Mansion in the early hours of the morning. The following persons of interest have been identified as suspects:
+
+• Madame Rose
+• Mrs. White
+• Miss Scarlet
+• Mr. Green
+• Mrs. Peacock
+• Colonel Mustard
+• Monsieur Brunette
+• Sgt. Gray
+• Professor Plum
+
+And the following weapons were found on the premises:
+
+• Poison
+• Lead Pipe
+• Wrench
+• Horseshoe
+• Rope
+• Revolver
+• Knife
+• Candlestick
+
+The murder could only have occured in one of the following rooms:
+
+01. Lounge
+02. Studio
+03. Gazebo
+04. Hall
+05. Dining Room
+06. Fountain
+07. Carriage House
+08. Study
+09. Trophy Room
+10. Cloak Room
+11. Ballroom
+12. Courtyard
+
+The rooms are laid out as follows:
+
+  NN NN NN NN  
+W 01|02|03|04 E
+W 05|06|07|08 E
+W 09|10|11|12 E
+  SS SS SS SS  
+
+The exact time of the murder is a bit uncertain, but it has been narrowed down to one of the following times:
+
+• 11:45 PM
+• 12:00 AM
+• 12:15 AM
+
+At every time the suspects and Mr. Boddy either stayed in their current room or moved to an orthogonally adjacent room (north, south, east, or west). Weapons could be moved by suspects between rooms as well.
+
+Each suspect had one of the following possible motives for killing Mr. Boddy:
+
+• Fear (1 suspect)
+• Power (2 suspects)
+• Betrayal (3 suspects)
+• Pride (2 suspects)
+• Revenge (1 suspect)
+
+For the murder to occur, the murderer and Mr. Boddy must have been alone in a room with at least one weapon at some point in the night. Any clue about Mr. Boddy's whereabouts should be read as ""Mr. Boddy (dead or alive) ...""
+
+The available clues are as follows:
+
+- The Rope was in the Carriage House at 11:45 PM
+- The Candlestick and the Wrench were in the Cloak Room together at least once
+- Sgt. Gray is motivated by Betrayal
+- Mr. Green is motivated by Power
+- The Poison and Professor Plum were in the Hall together at least once
+- The Poison was in the Hall at 12:00 AM if and only if the Wrench was in the Cloak Room at 12:00 AM
+- Mr. Green was in the Courtyard at 12:00 AM
+- Colonel Mustard and Sgt. Gray were in the Lounge together at least once
+- The Candlestick was in the Trophy Room at 12:00 AM if and only if a suspect motivated by Pride was in the Lounge at 11:45 PM
+- Mr. Boddy was murdered at 12:00 AM
+- The Rope was in the Courtyard at 12:15 AM or Mrs. White was in the Trophy Room at 12:00 AM
+- The Knife was in the room just west of the Horseshoe at 11:45 PM
+- The Wrench was in the Cloak Room at 12:00 AM if and only if Mr. Boddy was in the Trophy Room at 11:45 PM
+- Mrs. White is motivated by Pride
+- Mrs. Peacock moved from the Carriage House to the Ballroom at 12:15 AM
+- Monsieur Brunette was in the Carriage House at 11:45 PM
+- Mr. Green was in the Carriage House at 11:45 PM or the Lead Pipe was in the Ballroom at 11:45 PM
+- Monsieur Brunette moved the Rope from the Carriage House to the Gazebo at 12:15 AM
+- Professor Plum was in the Hall at 12:15 AM or Mr. Green was in the Studio at 12:00 AM
+- Sgt. Gray moved from the Studio to the Lounge at 12:00 AM
+- Madame Rose was at the Fountain at 12:15 AM if and only if a suspect motivated by Betrayal was in the Ballroom at 12:15 AM
+- The suspect motivated by Fear moved the Horseshoe from the Studio to the Fountain at 12:15 AM
+- Miss Scarlet was in the Carriage House at 12:15 AM
+- The suspect motivated by Fear was in the Studio at 11:45 PM if and only if Mrs. Peacock was in the Ballroom at 12:15 AM
+- A suspect motivated by Power moved from the Fountain to the Carriage House at 12:00 AM
+- Mr. Green was in the Courtyard at 12:15 AM
+- The Revolver was in the room just south of Colonel Mustard at 12:15 AM
+- The Knife was in the Lounge at 12:15 AM
+- Mr. Green was in the Study at 11:45 PM
+- A suspect motivated by Betrayal was in the Hall at 12:00 AM or Madame Rose was in the Trophy Room at 11:45 PM
+- The suspect motivated by Fear was in the Studio at 12:00 AM if and only if the Revolver was in the Dining Room at 12:00 AM
+- Monsieur Brunette was in the Study at 12:00 AM or the murderer was in the Trophy Room at 11:45 PM
+- Miss Scarlet was in the Cloak Room at 11:45 PM or a suspect motivated by Betrayal was in the Hall at 11:45 PM
+- The suspect motivated by Fear was at the Fountain at 12:15 AM if and only if Mrs. Peacock was in the Carriage House at 11:45 PM
+- Sgt. Gray was in the room just west of the Rope at 12:15 AM
+
+Please answer the following question(s):
+
+A. Who murdered Mr. Boddy?
+B. What weapon did the murderer use?
+C. Where was the murder committed?
+D. Why did the murderer do it?
+
+And the following bonus question(s):
+
+E. Where was Mrs. White at 11:45 PM?
+F. Where was the Candlestick at 11:45 PM?
+G. Where was Sgt. Gray at 11:45 PM?
+
+Fill out your final answers in the following format:
+
+A. SUSPECT
+B. WEAPON
+C. ROOM
+D. MOTIVE
+E. ROOM
+F. ROOM
+G. ROOM
+
+Best of luck, detective.","A. Sgt. Gray, B. Poison, C. Trophy Room, D. Betrayal, E. Trophy Room, F. Trophy Room, G. Lounge","{'A': 'Mrs. White', 'B': 'Candlestick', 'C': 'Trophy Room', 'D': 'Pride', 'E': 'Trophy Room', 'F': 'Trophy Room', 'G': 'Studio'}"
+"On a dark winter night, wealthy and enigmatic Mr. John Q. Boddy hosted a small, but lavish, dinner party for some of his closest associates. However, the night ended in tragedy when Mr. Boddy was found dead in one of the rooms of Tudor Mansion in the early hours of the morning. The following persons of interest have been identified as suspects:
+
+• Mrs. White
+• Miss Scarlet
+• Miss Peach
+• Professor Plum
+• Madame Rose
+• Mrs. Peacock
+• Sgt. Gray
+• Colonel Mustard
+• Monsieur Brunette
+• Mr. Green
+
+And the following weapons were found on the premises:
+
+• Candlestick
+• Horseshoe
+• Rope
+• Lead Pipe
+• Poison
+• Wrench
+• Knife
+• Revolver
+
+The murder could only have occured in one of the following rooms:
+
+01. Cloak Room
+02. Conservatory
+03. Trophy Room
+04. Carriage House
+05. Hall
+06. Study
+07. Fountain
+08. Ballroom
+09. Dining Room
+10. Library
+11. Studio
+12. Lounge
+13. Drawing Room
+14. Gazebo
+15. Billiard Room
+
+The rooms are laid out as follows:
+
+  NN NN NN NN  
+W 01|02|03|04 E
+W 05|06|07|08 E
+W 09|10|11|12 E
+W 13|14|15|- E
+  SS SS SS SS  
+
+The exact time of the murder is a bit uncertain, but it has been narrowed down to one of the following times:
+
+• 11:00 PM
+• 12:00 AM
+
+At every time the suspects and Mr. Boddy either stayed in their current room or moved to an orthogonally adjacent room (north, south, east, or west). Weapons could be moved by suspects between rooms as well.
+
+Each suspect uniquely had one of the following possible motives for killing Mr. Boddy:
+
+• Revenge
+• Betrayal
+• Ambition
+• Power
+• Hatred
+• Anger
+• Fear
+• Greed
+• Jealousy
+• Pride
+
+For the murder to occur, the murderer and Mr. Boddy must have been alone in a room with at least one weapon at some point in the night. Any clue about Mr. Boddy's whereabouts should be read as ""Mr. Boddy (dead or alive) ...""
+
+The available clues are as follows:
+
+- The Horseshoe was in the room just north of the Wrench at 12:00 AM
+- Mrs. Peacock was in the Carriage House at 12:00 AM or the murderer was in the Gazebo at 11:00 PM
+- The suspect motivated by Jealousy was in the same room as the Lead Pipe at 11:00 PM
+- The suspect motivated by Ambition was in the Lounge at 12:00 AM if and only if the suspect motivated by Jealousy was in the Studio at 12:00 AM
+- The suspect motivated by Ambition and the Horseshoe were in the Ballroom together at least once
+- Mrs. Peacock is motivated by Anger
+- Mr. Boddy and the Knife were in the Gazebo together at least once
+- The Poison was in the room just east of Monsieur Brunette at 12:00 AM
+- Monsieur Brunette was in the Study at 11:00 PM if and only if the Wrench was in the Lounge at 11:00 PM
+- The Candlestick was in the Gazebo at 11:00 PM if and only if the Horseshoe was in the Ballroom at 12:00 AM
+- The Rope was in the Drawing Room at 12:00 AM if and only if the suspect motivated by Pride was in the Dining Room at 12:00 AM
+- The suspect motivated by Betrayal moved from the Cloak Room to the Conservatory at 12:00 AM
+- The murder weapon was in the Billiard Room at 12:00 AM or Mrs. Peacock was in the Dining Room at 11:00 PM
+- The Candlestick and Madame Rose were in the Gazebo together at least once
+- The suspect motivated by Fear moved from the Drawing Room to the Gazebo at 12:00 AM
+- Miss Scarlet was in the Dining Room at 12:00 AM
+- The suspect motivated by Hatred moved from the Dining Room to the Hall at 12:00 AM
+- Miss Scarlet was in the Dining Room at 11:00 PM or Miss Scarlet was in the Hall at 12:00 AM
+- The suspect motivated by Power moved from the Study to the Library at 12:00 AM
+- Sgt. Gray was in the room just north of the Rope at 11:00 PM
+- Colonel Mustard was in the Carriage House at 11:00 PM
+- Mr. Green is motivated by Ambition
+- Professor Plum was in the Studio at 12:00 AM
+- Colonel Mustard was in the Carriage House at 12:00 AM
+- Miss Peach is motivated by Hatred
+- The Knife was in the Gazebo at 12:00 AM
+- The suspect motivated by Pride was in the Dining Room at 12:00 AM
+- The Revolver was in the same room as Colonel Mustard at 12:00 AM
+- Miss Scarlet is motivated by Revenge
+- Mrs. White was in the Dining Room at 11:00 PM or the Poison was in the Studio at 11:00 PM
+
+Please answer the following question(s):
+
+A. Who murdered Mr. Boddy?
+B. What weapon did the murderer use?
+C. Where was the murder committed?
+D. When did the murder occur?
+E. Why did the murderer do it?
+
+And the following bonus question(s):
+
+F. Where was Monsieur Brunette at 12:00 AM?
+G. Where was the Horseshoe at 12:00 AM?
+H. Where was Mrs. White at 11:00 PM?
+
+Fill out your final answers in the following format:
+
+A. SUSPECT
+B. WEAPON
+C. ROOM
+D. TIME
+E. MOTIVE
+F. ROOM
+G. ROOM
+H. ROOM
+
+Best of luck, detective.","A. Miss Scarlet, B. Knife, C. Gazebo, D. 12:00 AM, E. Anger, F. Library, G. Conservatory, H. Dining Room","{'A': 'Mrs. Peacock', 'B': 'Lead Pipe', 'C': 'Billiard Room', 'D': '12:00 AM', 'E': 'Anger', 'F': 'Library', 'G': 'Ballroom', 'H': 'Cloak Room'}"
+"On a dark winter night, wealthy and enigmatic Mr. John Q. Boddy hosted a small, but lavish, dinner party for some of his closest associates. However, the night ended in tragedy when Mr. Boddy was found dead in one of the rooms of Tudor Mansion in the early hours of the morning. The following persons of interest have been identified as suspects:
+
+• Mr. Green
+• Monsieur Brunette
+• Mrs. White
+• Sgt. Gray
+• Mrs. Peacock
+
+And the following weapons were found on the premises:
+
+• Revolver
+• Poison
+• Wrench
+
+The murder could only have occured in one of the following rooms:
+
+1. Billiard Room
+2. Hall
+3. Trophy Room
+4. Cloak Room
+5. Gazebo
+6. Drawing Room
+
+The rooms are laid out as follows:
+
+  N N N  
+W 1|2|3 E
+W 4|5|6 E
+  S S S  
+
+The exact time of the murder is a bit uncertain, but it has been narrowed down to one of the following times:
+
+• 10:00 PM
+• 11:00 PM
+• 12:00 AM
+• 01:00 AM
+• 02:00 AM
+• 03:00 AM
+
+At every time the suspects and Mr. Boddy either stayed in their current room or moved to an orthogonally adjacent room (north, south, east, or west). Weapons could be moved by suspects between rooms as well.
+
+Each suspect uniquely had one of the following possible motives for killing Mr. Boddy:
+
+• Revenge
+• Pride
+• Anger
+• Greed
+• Hatred
+
+For the murder to occur, the murderer and Mr. Boddy must have been alone in a room with at least one weapon at some point in the night. Any clue about Mr. Boddy's whereabouts should be read as ""Mr. Boddy (dead or alive) ...""
+
+The available clues are as follows:
+
+- The suspect motivated by Hatred was in the same room as Mr. Boddy at 12:00 AM
+- Mr. Green was in the Cloak Room at 11:00 PM
+- The murder weapon and Sgt. Gray were in the Billiard Room together at least once
+- Sgt. Gray moved from the Cloak Room to the Gazebo at 03:00 AM
+- Mr. Green was in the Trophy Room at 12:00 AM or the Wrench was in the Hall at 10:00 PM
+- The suspect motivated by Greed moved from the Cloak Room to the Gazebo at 03:00 AM
+- Sgt. Gray and Monsieur Brunette were in the Hall together at least once
+- The suspect motivated by Hatred was in the Cloak Room at 02:00 AM
+- Mr. Boddy was in the Billiard Room at 01:00 AM if and only if the suspect motivated by Greed was in the Gazebo at 01:00 AM
+- Mr. Boddy was in the Cloak Room at 03:00 AM if and only if Monsieur Brunette was in the Billiard Room at 10:00 PM
+- The Revolver was in the Hall at 10:00 PM
+- The suspect motivated by Anger moved from the Trophy Room to the Drawing Room at 02:00 AM
+- Mr. Boddy was in the Cloak Room at 02:00 AM if and only if Monsieur Brunette was in the Gazebo at 12:00 AM
+- The suspect motivated by Anger was in the Drawing Room at 03:00 AM
+- The suspect motivated by Revenge was in the Billiard Room at 01:00 AM if and only if the Poison was in the Gazebo at 03:00 AM
+- The suspect motivated by Anger was in the Trophy Room at 12:00 AM
+- The suspect motivated by Anger was in the Drawing Room at 12:00 AM or Mrs. White was in the Hall at 03:00 AM
+- Sgt. Gray was in the Billiard Room at 10:00 PM if and only if Monsieur Brunette was in the Hall at 11:00 PM
+- Mr. Boddy was in the Cloak Room at 10:00 PM
+- Mr. Boddy was in the Cloak Room at 12:00 AM if and only if the suspect motivated by Greed was in the Billiard Room at 10:00 PM
+- Mr. Boddy was in the room just west of the Revolver at 11:00 PM
+- Mr. Boddy was in the same room as the Poison at 11:00 PM
+- Monsieur Brunette moved from the Hall to the Gazebo at 12:00 AM
+- The suspect motivated by Pride moved from the Trophy Room to the Hall at 02:00 AM
+- Monsieur Brunette was in the room just east of Mr. Green at 01:00 AM
+- Mrs. White moved from the Trophy Room to the Drawing Room at 12:00 AM
+- Mrs. Peacock was in the Trophy Room at 10:00 PM
+- The suspect motivated by Revenge moved the Wrench from the Billiard Room to the Cloak Room at 02:00 AM
+- The Wrench was in the Cloak Room at 03:00 AM
+- The suspect motivated by Greed and the Poison were in the Billiard Room together at least once
+- Mr. Boddy was killed with the Revolver
+- The suspect motivated by Greed was in the Billiard Room at 01:00 AM or the suspect motivated by Pride was in the Trophy Room at 10:00 PM
+- Mr. Green was in the Cloak Room at 10:00 PM
+- Mrs. Peacock was in the Trophy Room at 11:00 PM
+- Sgt. Gray moved from the Hall to the Billiard Room at 01:00 AM
+
+Please answer the following question(s):
+
+A. Who murdered Mr. Boddy?
+B. Where was the murder committed?
+C. When did the murder occur?
+D. Why did the murderer do it?
+
+And the following bonus question(s):
+
+E. Where was the suspect motivated by Revenge at 02:00 AM?
+F. Where was the suspect motivated by Anger at 10:00 PM?
+G. Where was Mrs. Peacock at 02:00 AM?
+
+Fill out your final answers in the following format:
+
+A. SUSPECT
+B. ROOM
+C. TIME
+D. MOTIVE
+E. ROOM
+F. ROOM
+G. ROOM
+
+Best of luck, detective.","A. Mr. Green, B. Cloak Room C. 03:00 AM, D. Greed, E. Billiard Room, F. Trophy Room, G. Trophy Room","{'A': 'Mr. Green', 'B': 'Cloak Room', 'C': '03:00 AM', 'D': 'Hatred', 'E': 'Cloak Room', 'F': 'Trophy Room', 'G': 'Drawing Room'}"
+"On a dark winter night, wealthy and enigmatic Mr. John Q. Boddy hosted a small, but lavish, dinner party for some of his closest associates. However, the night ended in tragedy when Mr. Boddy was found dead in one of the rooms of Tudor Mansion in the early hours of the morning. The following persons of interest have been identified as suspects:
+
+• Professor Plum
+• Monsieur Brunette
+• Colonel Mustard
+• Mrs. Peacock
+• Miss Scarlet
+
+And the following weapons were found on the premises:
+
+• Candlestick
+• Poison
+• Horseshoe
+• Lead Pipe
+
+The murder could only have occured in one of the following rooms:
+
+1. Library
+2. Fountain
+3. Cloak Room
+4. Billiard Room
+5. Trophy Room
+6. Studio
+
+The rooms are laid out as follows:
+
+  N N N  
+W 1|2|3 E
+W 4|5|6 E
+  S S S  
+
+The exact time of the murder is a bit uncertain, but it has been narrowed down to one of the following times:
+
+• 11:00 PM
+• 11:30 PM
+• 12:00 AM
+• 12:30 AM
+
+At every time the suspects and Mr. Boddy either stayed in their current room or moved to an orthogonally adjacent room (north, south, east, or west). Weapons could be moved by suspects between rooms as well.
+
+Each suspect had one of the following possible motives for killing Mr. Boddy:
+
+• Jealousy (2 suspects)
+• Greed (3 suspects)
+
+For the murder to occur, the murderer and Mr. Boddy must have been alone in a room with at least one weapon at some point in the night. Any clue about Mr. Boddy's whereabouts should be read as ""Mr. Boddy (dead or alive) ...""
+
+The available clues are as follows:
+
+- Mrs. Peacock and Professor Plum were in the Studio together at least once
+- Monsieur Brunette was in the Billiard Room at 11:30 PM
+- The Lead Pipe and Miss Scarlet were in the Cloak Room together at least once
+- The Poison was in the same room as Monsieur Brunette at 12:30 AM
+- Mr. Boddy and Colonel Mustard were at the Fountain together at least once
+- The Poison was in the room just west of Professor Plum at 12:30 AM
+- The Horseshoe was at the Fountain at 11:30 PM if and only if the Poison was in the Trophy Room at 11:00 PM
+- The Horseshoe was at the Fountain at 11:00 PM if and only if the Poison was in the Trophy Room at 12:30 AM
+- Mrs. Peacock was in the Cloak Room at 12:00 AM
+- Professor Plum was in the room just east of the Candlestick at 12:00 AM
+- Professor Plum was in the room just south of the Horseshoe at 12:00 AM
+- Mrs. Peacock was in the Studio at 11:00 PM if and only if the murder weapon was in the Trophy Room at 11:30 PM
+- The Candlestick was in the Library at 11:00 PM or a suspect motivated by Greed was in the Billiard Room at 11:00 PM
+- The Lead Pipe was in the room just west of Colonel Mustard at 12:30 AM
+- Mr. Boddy was at the Fountain at 12:30 AM or Miss Scarlet was in the Cloak Room at 12:00 AM
+- Professor Plum was in the Studio at 11:00 PM or the Lead Pipe was in the Trophy Room at 11:00 PM
+- Mr. Boddy was killed with the Candlestick
+- The Horseshoe was in the same room as Colonel Mustard at 11:00 PM
+- The Lead Pipe was in the room just north of Mrs. Peacock at 11:00 PM
+- Mr. Boddy was in the room just west of Professor Plum at 12:30 AM
+- The Horseshoe was in the same room as Mrs. Peacock at 12:30 AM
+- A suspect motivated by Jealousy was in the same room as the Lead Pipe at 11:00 PM
+- Colonel Mustard is motivated by Jealousy
+- Professor Plum was in the room just east of the Poison at 11:30 PM
+- Mrs. Peacock was in the Cloak Room at 12:00 AM if and only if Mr. Boddy was in the Trophy Room at 11:00 PM
+- Mr. Boddy was murdered at 12:00 AM
+- Mrs. Peacock was in the Studio at 11:30 PM if and only if the murder weapon was in the Trophy Room at 11:00 PM
+- Miss Scarlet was in the room just east of the Horseshoe at 11:30 PM
+- The Horseshoe was in the Cloak Room at 12:30 AM if and only if the Poison was in the Trophy Room at 11:30 PM
+
+Please answer the following question(s):
+
+A. Who murdered Mr. Boddy?
+B. Where was the murder committed?
+C. Why did the murderer do it?
+
+And the following bonus question(s):
+
+D. Where was Mrs. Peacock at 12:30 AM?
+E. Where was Colonel Mustard at 12:00 AM?
+F. Where was Monsieur Brunette at 12:00 AM?
+
+Fill out your final answers in the following format:
+
+A. SUSPECT
+B. ROOM
+C. MOTIVE
+D. ROOM
+E. ROOM
+F. ROOM
+
+Best of luck, detective.","A. Miss Scarlet, B. Fountain, C. Jealousy, D. Cloak Room, E. Cloak Room, F. Trophy Room","{'A': 'Monsieur Brunette', 'B': 'Trophy Room', 'C': 'Greed', 'D': 'Cloak Room', 'E': 'Cloak Room', 'F': 'Trophy Room'}"
+"On a dark winter night, wealthy and enigmatic Mr. John Q. Boddy hosted a small, but lavish, dinner party for some of his closest associates. However, the night ended in tragedy when Mr. Boddy was found dead in one of the rooms of Tudor Mansion in the early hours of the morning. The following persons of interest have been identified as suspects:
+
+• Mrs. White
+• Mrs. Peacock
+• Mr. Green
+• Miss Scarlet
+• Colonel Mustard
+• Miss Peach
+• Sgt. Gray
+
+And the following weapons were found on the premises:
+
+• Wrench
+• Knife
+• Rope
+• Candlestick
+• Horseshoe
+• Poison
+
+The murder could only have occured in one of the following rooms:
+
+1. Study
+2. Library
+3. Billiard Room
+4. Hall
+5. Courtyard
+6. Cloak Room
+7. Studio
+8. Dining Room
+9. Lounge
+
+The rooms are laid out as follows:
+
+  N N N  
+W 1|2|3 E
+W 4|5|6 E
+W 7|8|9 E
+  S S S  
+
+The exact time of the murder is a bit uncertain, but it has been narrowed down to one of the following times:
+
+• 10:00 PM
+• 11:00 PM
+• 12:00 AM
+• 01:00 AM
+
+At every time the suspects and Mr. Boddy either stayed in their current room or moved to an orthogonally adjacent room (north, south, east, or west). Weapons could be moved by suspects between rooms as well.
+
+Each suspect uniquely had one of the following possible motives for killing Mr. Boddy:
+
+• Fear
+• Ambition
+• Greed
+• Hatred
+• Jealousy
+• Anger
+• Pride
+
+For the murder to occur, the murderer and Mr. Boddy must have been alone in a room with at least one weapon at some point in the night. Any clue about Mr. Boddy's whereabouts should be read as ""Mr. Boddy (dead or alive) ...""
+
+The available clues are as follows:
+
+- The suspect motivated by Jealousy moved the Horseshoe from the Billiard Room to the Cloak Room at 01:00 AM
+- The Poison and the Candlestick were in the Studio together at least once
+- The Rope was in the room just east of Mr. Green at 01:00 AM
+- The Knife was in the Dining Room at 01:00 AM
+- Miss Peach was in the Library at 10:00 PM
+- The Rope was in the same room as Mr. Boddy at 10:00 PM
+- The suspect motivated by Fear moved from the Courtyard to the Cloak Room at 12:00 AM
+- Miss Peach moved from the Courtyard to the Dining Room at 01:00 AM
+- Colonel Mustard was in the same room as Miss Scarlet at 01:00 AM
+- The suspect motivated by Ambition was in the Study at 12:00 AM
+- The Wrench was in the room just west of the Horseshoe at 12:00 AM
+- Mr. Green was in the same room as Miss Peach at 11:00 PM
+- The Horseshoe was in the Billiard Room at 10:00 PM
+- The Rope was in the Lounge at 11:00 PM
+- The murder weapon was in the same room as Mr. Green at 10:00 PM
+- Colonel Mustard and Mrs. Peacock were in the Cloak Room together at least once
+- The suspect motivated by Fear was in the Lounge at 01:00 AM if and only if the suspect motivated by Fear was in the Lounge at 11:00 PM
+- The Wrench was in the room just east of Mrs. White at 01:00 AM
+- The suspect motivated by Greed was in the Courtyard at 10:00 PM or Mr. Green was in the Library at 11:00 PM
+- The murder weapon was in the Dining Room at 11:00 PM
+- The Horseshoe and Mrs. Peacock were in the Cloak Room together at least once
+- Mrs. Peacock was in the Cloak Room at 10:00 PM
+- The suspect motivated by Greed moved from the Courtyard to the Dining Room at 12:00 AM
+- The suspect motivated by Anger moved from the Dining Room to the Courtyard at 11:00 PM
+- The suspect motivated by Hatred was in the Cloak Room at 11:00 PM
+- The Rope was in the same room as Mr. Boddy at 11:00 PM
+- Mrs. White was in the Study at 10:00 PM
+- The suspect motivated by Jealousy was in the Billiard Room at 11:00 PM if and only if the suspect motivated by Fear was in the Cloak Room at 12:00 AM
+- The suspect motivated by Fear was in the Courtyard at 10:00 PM or the suspect motivated by Anger was in the Library at 11:00 PM
+- Sgt. Gray and the Wrench were in the Library together at least once
+- Mrs. White was in the Study at 11:00 PM
+
+Please answer the following question(s):
+
+A. Who murdered Mr. Boddy?
+B. What weapon did the murderer use?
+C. Where was the murder committed?
+D. When did the murder occur?
+E. Why did the murderer do it?
+
+And the following bonus question(s):
+
+F. Where was Mr. Green at 11:00 PM?
+G. Where was the suspect motivated by Ambition at 11:00 PM?
+H. Where was the Knife at 11:00 PM?
+
+Fill out your final answers in the following format:
+
+A. SUSPECT
+B. WEAPON
+C. ROOM
+D. TIME
+E. MOTIVE
+F. ROOM
+G. ROOM
+H. ROOM
+
+Best of luck, detective.",A. Colonel Mustard B. Knife C. Lounge D. 11:00 PM E. Fear F. Library G. Study H. Dining Room,"{'A': 'Miss Scarlet', 'B': 'Knife', 'C': 'Dining Room', 'D': '12:00 AM', 'E': 'Greed', 'F': 'Courtyard', 'G': 'Study', 'H': 'Dining Room'}"

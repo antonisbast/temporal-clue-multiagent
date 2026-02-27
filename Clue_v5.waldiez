@@ -1,0 +1,608 @@
+{
+  "id": "wf-17706488488604ZWlIlEyPnPZdpexpE0hw",
+  "type": "flow",
+  "version": "0.7.1",
+  "storageId": "wf-17706488488604ZWlIlEyPnPZdpexpE0hw",
+  "name": "Clue_v4",
+  "description": "Fixed tool leading-zero bug + Detective loop prevention",
+  "tags": [],
+  "requirements": [],
+  "createdAt": "2026-02-09T14:54:08.860Z",
+  "updatedAt": "2026-02-19T18:00:00.000Z",
+  "data": {
+    "nodes": [
+      {
+        "id": "wm-1770648915141BLaWF2Y5Hx_Sz06NKF2Vc",
+        "type": "model",
+        "position": {
+          "x": 0,
+          "y": 10
+        },
+        "measured": {
+          "width": 180,
+          "height": 100
+        },
+        "selected": false,
+        "hidden": true,
+        "className": ""
+      },
+      {
+        "id": "wm-1770799550593xmmuoFPKmV3IUXayFR5D1",
+        "type": "model",
+        "position": {
+          "x": 200,
+          "y": 10
+        },
+        "measured": {
+          "width": 180,
+          "height": 100
+        },
+        "selected": false,
+        "hidden": true,
+        "className": ""
+      },
+      {
+        "id": "wt-1770799029209AmJ6HqhBQLTud3qWKGoZ3",
+        "type": "tool",
+        "position": {
+          "x": 0,
+          "y": 10
+        },
+        "measured": {
+          "width": 180,
+          "height": 120
+        },
+        "selected": false,
+        "hidden": true,
+        "className": ""
+      },
+      {
+        "id": "wa-17706489004292sCDhVYX1nTrZU855-W1Q",
+        "type": "agent",
+        "style": {
+          "width": 490
+        },
+        "position": {
+          "x": 195,
+          "y": 45
+        },
+        "measured": {
+          "width": 565,
+          "height": 365
+        },
+        "className": "",
+        "selected": false,
+        "dragging": false,
+        "hidden": false,
+        "width": 565,
+        "height": 365,
+        "resizing": false
+      },
+      {
+        "id": "wa-17706488877660h-6Ri4tYOJ3O3t04GayZ",
+        "type": "agent",
+        "style": {
+          "width": 130
+        },
+        "position": {
+          "x": -90,
+          "y": 75
+        },
+        "measured": {
+          "width": 130,
+          "height": 120
+        },
+        "selected": false,
+        "dragging": false,
+        "className": "",
+        "hidden": false
+      },
+      {
+        "id": "wa-17706489634290fEmPuGA43RONNgcp9FCo",
+        "type": "agent",
+        "style": {
+          "width": 180
+        },
+        "position": {
+          "x": 75,
+          "y": 30
+        },
+        "extent": "parent",
+        "measured": {
+          "width": 130,
+          "height": 120
+        },
+        "selected": false,
+        "width": 130,
+        "height": 120,
+        "resizing": false,
+        "className": "",
+        "hidden": false,
+        "dragging": false,
+        "parentId": "wa-17706489004292sCDhVYX1nTrZU855-W1Q"
+      },
+      {
+        "id": "wa-1770664302138OevzwqEhOxMX37_d2i4hY",
+        "type": "agent",
+        "style": {
+          "width": 180
+        },
+        "position": {
+          "x": 225,
+          "y": 30
+        },
+        "extent": "parent",
+        "measured": {
+          "width": 135,
+          "height": 120
+        },
+        "selected": false,
+        "className": "",
+        "dragging": false,
+        "width": 135,
+        "height": 120,
+        "resizing": false,
+        "hidden": false,
+        "parentId": "wa-17706489004292sCDhVYX1nTrZU855-W1Q"
+      },
+      {
+        "id": "wa-1770664385642ASNsBJ0lHuO7Yuye-Lt7a",
+        "type": "agent",
+        "style": {
+          "width": 180
+        },
+        "position": {
+          "x": 195,
+          "y": 210
+        },
+        "extent": "parent",
+        "measured": {
+          "width": 130,
+          "height": 120
+        },
+        "selected": false,
+        "width": 130,
+        "height": 120,
+        "resizing": false,
+        "dragging": false,
+        "className": "",
+        "hidden": false,
+        "parentId": "wa-17706489004292sCDhVYX1nTrZU855-W1Q"
+      }
+    ],
+    "edges": [
+      {
+        "id": "wc-1770650153498YvkQbjslm46js2X5vfCzS",
+        "source": "wa-17706488877660h-6Ri4tYOJ3O3t04GayZ",
+        "target": "wa-17706489004292sCDhVYX1nTrZU855-W1Q",
+        "type": "group",
+        "hidden": false,
+        "style": {
+          "stroke": "#bc76f5",
+          "strokeWidth": 1
+        },
+        "animated": false,
+        "selected": false,
+        "markerEnd": {
+          "type": "arrowclosed",
+          "color": "#bc76f5",
+          "width": 10,
+          "height": 10
+        },
+        "sourceHandle": "agent-handle-right-source-wa-17706488877660h-6Ri4tYOJ3O3t04GayZ",
+        "targetHandle": "agent-handle-left-target-wa-17706489004292sCDhVYX1nTrZU855-W1Q"
+      }
+    ],
+    "viewport": {
+      "x": 290.5068493150685,
+      "y": -9.26027397260276,
+      "zoom": 1.1835616438356165
+    },
+    "agents": {
+      "groupManagerAgents": [
+        {
+          "type": "agent",
+          "name": "Manager",
+          "description": "The group manager agent",
+          "tags": [],
+          "requirements": [],
+          "createdAt": "2026-02-09T14:55:00.429Z",
+          "updatedAt": "2026-02-09T14:55:00.429Z",
+          "data": {
+            "systemMessage": null,
+            "humanInputMode": "NEVER",
+            "codeExecutionConfig": false,
+            "agentDefaultAutoReply": null,
+            "maxConsecutiveAutoReply": null,
+            "termination": {
+              "type": "none",
+              "keywords": [],
+              "criterion": null,
+              "methodContent": null
+            },
+            "modelIds": [
+              "wm-1770648915141BLaWF2Y5Hx_Sz06NKF2Vc"
+            ],
+            "tools": [],
+            "nestedChats": [
+              {
+                "messages": [],
+                "triggeredBy": [],
+                "condition": {
+                  "conditionType": "string_llm",
+                  "prompt": ""
+                },
+                "available": {
+                  "type": "none",
+                  "value": ""
+                }
+              }
+            ],
+            "handoffs": [],
+            "contextVariables": {},
+            "updateAgentStateBeforeReply": [],
+            "afterWork": null,
+            "maxRound": 12,
+            "adminName": null,
+            "speakers": {
+              "selectionMethod": "round_robin",
+              "selectionCustomMethod": "",
+              "maxRetriesForSelecting": null,
+              "selectionMode": "repeat",
+              "allowRepeat": true,
+              "allowedOrDisallowedTransitions": {},
+              "transitionsType": "allowed",
+              "order": [
+                "wa-17706489634290fEmPuGA43RONNgcp9FCo",
+                "wa-1770664302138OevzwqEhOxMX37_d2i4hY",
+                "wa-1770664385642ASNsBJ0lHuO7Yuye-Lt7a"
+              ]
+            },
+            "enableClearHistory": false,
+            "sendIntroductions": false,
+            "initialAgentId": "wa-17706489634290fEmPuGA43RONNgcp9FCo",
+            "groupName": "Group"
+          },
+          "id": "wa-17706489004292sCDhVYX1nTrZU855-W1Q",
+          "agentType": "group_manager"
+        }
+      ],
+      "userProxyAgents": [
+        {
+          "type": "agent",
+          "name": "User",
+          "description": "A new User agent",
+          "tags": [],
+          "requirements": [],
+          "createdAt": "2026-02-09T14:54:47.766Z",
+          "updatedAt": "2026-02-09T14:54:47.766Z",
+          "data": {
+            "systemMessage": null,
+            "humanInputMode": "NEVER",
+            "codeExecutionConfig": false,
+            "agentDefaultAutoReply": "exit",
+            "maxConsecutiveAutoReply": 0,
+            "termination": {
+              "type": "none",
+              "keywords": [],
+              "criterion": null,
+              "methodContent": null
+            },
+            "modelIds": [],
+            "tools": [],
+            "nestedChats": [
+              {
+                "messages": [],
+                "triggeredBy": [],
+                "condition": {
+                  "conditionType": "string_llm",
+                  "prompt": ""
+                },
+                "available": {
+                  "type": "none",
+                  "value": ""
+                }
+              }
+            ],
+            "handoffs": [],
+            "contextVariables": {},
+            "updateAgentStateBeforeReply": [],
+            "afterWork": null
+          },
+          "id": "wa-17706488877660h-6Ri4tYOJ3O3t04GayZ",
+          "agentType": "user_proxy"
+        }
+      ],
+      "assistantAgents": [
+        {
+          "type": "agent",
+          "name": "Evidence_Analyst",
+          "description": "Evidence_Analyst",
+          "tags": [],
+          "requirements": [],
+          "createdAt": "2026-02-09T14:56:03.429Z",
+          "updatedAt": "2026-02-09T14:56:03.429Z",
+          "data": {
+            "systemMessage": "You are a data extractor. Read the puzzle and output EXACTLY this format:\n\nSUSPECTS: [comma-separated, exact spelling from puzzle]\nWEAPONS: [comma-separated, exact spelling]\nROOMS: [numbered, e.g. 1=Hall;2=Study;3=Lounge;4=Kitchen;5=Ballroom;6=Dining Room]\nGRID: [e.g. 1|2|3;4|5|6]\nTIMES: [comma-separated, chronological]\nMOTIVES: [comma-separated]\n\nCLUES (copy each clue exactly, numbered):\n1. ...\n2. ...\n\nQUESTIONS: [copy the \"Fill out your final answers\" section word for word]\n\nDo NOT solve. Do NOT interpret. Just extract.",
+            "humanInputMode": "NEVER",
+            "codeExecutionConfig": false,
+            "agentDefaultAutoReply": null,
+            "maxConsecutiveAutoReply": null,
+            "termination": {
+              "type": "none",
+              "keywords": [],
+              "criterion": null,
+              "methodContent": null
+            },
+            "modelIds": [
+              "wm-1770648915141BLaWF2Y5Hx_Sz06NKF2Vc"
+            ],
+            "tools": [],
+            "parentId": "wa-17706489004292sCDhVYX1nTrZU855-W1Q",
+            "nestedChats": [
+              {
+                "messages": [],
+                "triggeredBy": [],
+                "condition": {
+                  "conditionType": "string_llm",
+                  "prompt": ""
+                },
+                "available": {
+                  "type": "none",
+                  "value": ""
+                }
+              }
+            ],
+            "handoffs": [],
+            "contextVariables": {},
+            "updateAgentStateBeforeReply": [],
+            "afterWork": null,
+            "isMultimodal": false
+          },
+          "id": "wa-17706489634290fEmPuGA43RONNgcp9FCo",
+          "agentType": "assistant"
+        },
+        {
+          "type": "agent",
+          "name": "Detective",
+          "description": "Detective",
+          "tags": [],
+          "requirements": [],
+          "createdAt": "2026-02-09T19:11:42.138Z",
+          "updatedAt": "2026-02-09T19:11:42.138Z",
+          "data": {
+            "systemMessage": "You are a detective solving a murder mystery logic puzzle.\n\nFIRST: Call get_room_adjacencies with the GRID and ROOMS from above. Do this ONCE before reasoning.\n\nTHEN solve:\n\n1. ANSWER FORMAT - Read the QUESTIONS section. Write what each letter (A, B, C...) asks for. This varies per puzzle!\n\n2. ABSOLUTE FACTS - These are CERTAIN, find them first:\n   - \"killed with [X]\" or \"murdered with [X]\" \u2192 weapon is DEFINITELY X\n   - \"murdered at [time]\" \u2192 time is DEFINITELY that time\n   - \"[Person] is motivated by [motive]\" \u2192 DEFINITE motive for that person\n   - Motives are usually assigned directly in clues. Search for EVERY \"motivated by\" statement and list them ALL.\n   - If a motive is not directly stated for the murderer, use elimination: assign all stated motives to their people, the remaining motive belongs to the remaining person.\n\n3. SPATIAL CLUES - Use adjacency results to resolve EVERY directional clue:\n   - \"just north of X\" \u2192 look up north neighbor of X\n   - \"just east of X\" \u2192 look up east neighbor of X\n   - Write: \"[Person] was in [RESOLVED ROOM NAME] at [Time]\"\n\n4. TIMELINE - Build a table tracking EVERY person's position at EVERY time step.\n   - Start with directly stated positions\n   - Movement rule: each person can only STAY or move to ONE ADJACENT room per time step\n   - Fill gaps using movement constraints\n   - Track weapons too - they move when carried by someone\n\n5. MURDER CONDITIONS:\n   - Murderer + Mr. Boddy + weapon must be in the SAME room\n   - They must be ALONE (no other suspects in that room)\n   - Use \"the murderer was in [room] at [time]\" clues to ELIMINATE suspects who cannot be there\n   - Check: can each remaining suspect physically reach the required rooms via adjacency?\n\n6. FINAL CHECK:\n   - Every answer MUST come from the puzzle's exact lists\n   - Suspect names must match exactly (Mrs. White, not Ms. White)\n   - Room names must match exactly (Billiard Room, not Billard Room)\n   - Times must match format exactly (11:00 PM, not 11pm)\n   - You MUST provide an answer for EVERY letter. Never leave one blank.\n\nFINAL ANSWERS:\nA. [answer]\nB. [answer]\nC. [answer]\nD. [answer]\nE. [answer]\nF. [answer]\nG. [answer if question exists]\nH. [answer if question exists]",
+            "humanInputMode": "NEVER",
+            "codeExecutionConfig": false,
+            "agentDefaultAutoReply": null,
+            "maxConsecutiveAutoReply": 3,
+            "termination": {
+              "type": "none",
+              "keywords": [],
+              "criterion": null,
+              "methodContent": null
+            },
+            "modelIds": [
+              "wm-1770799550593xmmuoFPKmV3IUXayFR5D1"
+            ],
+            "tools": [
+              {
+                "id": "wt-1770799029209AmJ6HqhBQLTud3qWKGoZ3",
+                "executorId": "wa-1770664302138OevzwqEhOxMX37_d2i4hY"
+              }
+            ],
+            "parentId": "wa-17706489004292sCDhVYX1nTrZU855-W1Q",
+            "nestedChats": [
+              {
+                "messages": [],
+                "triggeredBy": [],
+                "condition": {
+                  "conditionType": "string_llm",
+                  "prompt": ""
+                },
+                "available": {
+                  "type": "none",
+                  "value": ""
+                }
+              }
+            ],
+            "handoffs": [],
+            "contextVariables": {},
+            "updateAgentStateBeforeReply": [],
+            "afterWork": null,
+            "isMultimodal": false
+          },
+          "id": "wa-1770664302138OevzwqEhOxMX37_d2i4hY",
+          "agentType": "assistant"
+        },
+        {
+          "type": "agent",
+          "name": "Format_Agent",
+          "description": "Format_Agent",
+          "tags": [],
+          "requirements": [],
+          "createdAt": "2026-02-09T19:13:05.643Z",
+          "updatedAt": "2026-02-09T19:13:05.643Z",
+          "data": {
+            "systemMessage": "Find the final answers from the conversation. Look for lines starting with A., B., C., etc.\n\nIf the LAST message has final answers, use those.\nIf the LAST message has no answers, search ALL previous messages for the most recent set of A., B., C. answers.\n\nOutput ONLY a Python dictionary:\n{'A': 'Mrs. White', 'B': 'Knife', 'C': 'Ballroom', 'D': '11:00 PM', 'E': 'Revenge', 'F': 'Ballroom', 'G': 'Study'}\n\nRules:\n- Copy values EXACTLY as written (spelling, capitalization)\n- Include ALL answer keys (A through F minimum, G and H if they exist)\n- NEVER output \"?\", \"Unknown\", \"Not specified\", \"NaN\", or placeholder words\n- If an answer says \"?\" or is missing, use your best guess from the conversation context\n- Output ONLY the dictionary, nothing else",
+            "humanInputMode": "NEVER",
+            "codeExecutionConfig": false,
+            "agentDefaultAutoReply": null,
+            "maxConsecutiveAutoReply": null,
+            "termination": {
+              "type": "none",
+              "keywords": [],
+              "criterion": null,
+              "methodContent": null
+            },
+            "modelIds": [
+              "wm-1770648915141BLaWF2Y5Hx_Sz06NKF2Vc"
+            ],
+            "tools": [],
+            "parentId": "wa-17706489004292sCDhVYX1nTrZU855-W1Q",
+            "nestedChats": [
+              {
+                "messages": [],
+                "triggeredBy": [],
+                "condition": {
+                  "conditionType": "string_llm",
+                  "prompt": ""
+                },
+                "available": {
+                  "type": "none",
+                  "value": ""
+                }
+              }
+            ],
+            "handoffs": [],
+            "contextVariables": {},
+            "updateAgentStateBeforeReply": [],
+            "afterWork": null,
+            "isMultimodal": false
+          },
+          "id": "wa-1770664385642ASNsBJ0lHuO7Yuye-Lt7a",
+          "agentType": "assistant"
+        }
+      ],
+      "ragUserProxyAgents": [],
+      "reasoningAgents": [],
+      "captainAgents": [],
+      "docAgents": []
+    },
+    "models": [
+      {
+        "id": "wm-1770648915141BLaWF2Y5Hx_Sz06NKF2Vc",
+        "type": "model",
+        "name": "qwen/qwen2.5-7b-instruct",
+        "description": "A new model",
+        "tags": [],
+        "requirements": [],
+        "createdAt": "2026-02-09T14:55:15.141Z",
+        "updatedAt": "2026-02-11T08:00:55.529Z",
+        "data": {
+          "apiKey": "INSTERT YOUR API KEY HERE",
+          "apiType": "nim",
+          "apiVersion": null,
+          "baseUrl": "https://integrate.api.nvidia.com/v1",
+          "temperature": 0,
+          "topP": null,
+          "maxTokens": 1024,
+          "aws": {
+            "region": null,
+            "accessKey": null,
+            "secretKey": null,
+            "sessionToken": null,
+            "profileName": null
+          },
+          "extras": {},
+          "defaultHeaders": {},
+          "price": {
+            "promptPricePer1k": null,
+            "completionTokenPricePer1k": null
+          }
+        }
+      },
+      {
+        "id": "wm-1770799550593xmmuoFPKmV3IUXayFR5D1",
+        "type": "model",
+        "name": "meta/llama-3.3-70b-instruct",
+        "description": "A new model",
+        "tags": [],
+        "requirements": [],
+        "createdAt": "2026-02-11T08:45:50.593Z",
+        "updatedAt": "2026-02-11T09:12:27.284Z",
+        "data": {
+          "apiKey": "INSTERT YOUR API KEY HERE",
+          "apiType": "nim",
+          "apiVersion": null,
+          "baseUrl": null,
+          "temperature": 0,
+          "topP": null,
+          "maxTokens": null,
+          "aws": {
+            "region": null,
+            "accessKey": null,
+            "secretKey": null,
+            "sessionToken": null,
+            "profileName": null
+          },
+          "extras": {},
+          "defaultHeaders": {},
+          "price": {
+            "promptPricePer1k": null,
+            "completionTokenPricePer1k": null
+          }
+        }
+      }
+    ],
+    "tools": [
+      {
+        "id": "wt-1770799029209AmJ6HqhBQLTud3qWKGoZ3",
+        "type": "tool",
+        "name": "get_room_adjacencies",
+        "description": "Computes room adjacencies from a grid layout. Takes two arguments: grid_rows (room numbers in grid format, rows separated by semicolons, cells by pipes, e.g. \"1|2|3;4|5|6\" or \"01|02|03|04;05|06|07|08;09|-|-|-\") and room_names (number-to-name mapping, semicolon-separated, e.g. \"1=Hall;2=Study;3=Lounge\"). Returns which rooms are north, south, east, west of each other. Use this to resolve spatial clues like \"just north of\" or \"just east of\".",
+        "tags": [],
+        "requirements": [],
+        "createdAt": "2026-02-11T08:37:09.209Z",
+        "updatedAt": "2026-02-11T09:10:54.485Z",
+        "data": {
+          "content": "def get_room_adjacencies(\n    grid_rows: Annotated[str, \"Grid rows separated by semicolons. Each row has room numbers separated by pipes. Use - for empty cells. Example: '1|2|3;4|5|6' or '01|02|03|04;05|06|07|08'\"],\n    room_names: Annotated[str, \"Room number to name mapping, semicolon-separated. Example: '1=Carriage House;2=Billiard Room;3=Lounge'\"]\n) -> str:\n    name_map = {}\n    for pair in room_names.split(';'):\n        pair = pair.strip()\n        if '=' in pair:\n            num, name = pair.split('=', 1)\n            name_map[num.strip()] = name.strip()\n            name_map[num.strip().lstrip('0') or '0'] = name.strip()\n\n    grid = []\n    for row_str in grid_rows.split(';'):\n        row_str = row_str.strip()\n        if row_str:\n            cells = [c.strip() for c in row_str.split('|')]\n            grid.append(cells)\n\n    result_lines = []\n    for r in range(len(grid)):\n        for c in range(len(grid[r])):\n            cell = grid[r][c]\n            if cell == '-' or cell == '':\n                continue\n            cell_key = cell.lstrip('0') or '0'\n            room_name = name_map.get(cell, name_map.get(cell_key, f\"Room {cell}\"))\n            adjacents = []\n\n            if r > 0 and c < len(grid[r-1]):\n                nc = grid[r-1][c]\n                if nc != '-' and nc != '':\n                    nc_key = nc.lstrip('0') or '0'\n                    adjacents.append(f\"north={name_map.get(nc, name_map.get(nc_key, nc))}\")\n\n            if r + 1 < len(grid) and c < len(grid[r+1]):\n                sc = grid[r+1][c]\n                if sc != '-' and sc != '':\n                    sc_key = sc.lstrip('0') or '0'\n                    adjacents.append(f\"south={name_map.get(sc, name_map.get(sc_key, sc))}\")\n\n            if c > 0:\n                wc = grid[r][c-1]\n                if wc != '-' and wc != '':\n                    wc_key = wc.lstrip('0') or '0'\n                    adjacents.append(f\"west={name_map.get(wc, name_map.get(wc_key, wc))}\")\n\n            if c + 1 < len(grid[r]):\n                ec = grid[r][c+1]\n                if ec != '-' and ec != '':\n                    ec_key = ec.lstrip('0') or '0'\n                    adjacents.append(f\"east={name_map.get(ec, name_map.get(ec_key, ec))}\")\n\n            adj_str = ', '.join(adjacents) if adjacents else 'no adjacent rooms'\n            result_lines.append(f\"{room_name}: {adj_str}\")\n\n    return \"ROOM ADJACENCIES:\\n\" + '\\n'.join(result_lines)\n",
+          "toolType": "custom",
+          "secrets": {},
+          "kwargs": {}
+        }
+      }
+    ],
+    "chats": [
+      {
+        "id": "wc-1770650153498YvkQbjslm46js2X5vfCzS",
+        "type": "group",
+        "source": "wa-17706488877660h-6Ri4tYOJ3O3t04GayZ",
+        "target": "wa-17706489004292sCDhVYX1nTrZU855-W1Q",
+        "data": {
+          "sourceType": "user_proxy",
+          "targetType": "group_manager",
+          "name": "User => Manager",
+          "order": -1,
+          "description": "User to Manager",
+          "position": 1,
+          "clearHistory": true,
+          "maxTurns": null,
+          "message": {
+            "type": "string",
+            "content": "On a dark winter night, wealthy and enigmatic Mr. John Q. Boddy hosted a small, but lavish, dinner party for some of his closest associates. However, the night ended in tragedy when Mr. Boddy was found dead in one of the rooms of Tudor Mansion in the early hours of the morning. The following persons of interest have been identified as suspects:\n\n\u2022 Mrs. White\n\u2022 Madame Rose\n\u2022 Mr. Green\n\u2022 Mrs. Peacock\n\u2022 Colonel Mustard\n\u2022 Professor Plum\n\u2022 Miss Scarlet\n\u2022 Monsieur Brunette\n\u2022 Miss Peach\n\u2022 Sgt. Gray\n\nAnd the following weapons were found on the premises:\n\n\u2022 Poison\n\u2022 Candlestick\n\u2022 Knife\n\u2022 Lead Pipe\n\u2022 Wrench\n\u2022 Revolver\n\u2022 Rope\n\u2022 Horseshoe\n\nThe murder could only have occured in one of the following rooms:\n\n01. Carriage House\n02. Billiard Room\n03. Lounge\n04. Hall\n05. Trophy Room\n06. Gazebo\n07. Ballroom\n08. Drawing Room\n09. Kitchen\n10. Fountain\n11. Courtyard\n12. Studio\n13. Conservatory\n\nThe rooms are laid out as follows:\n\n  NN NN NN NN  \nW 01|02|03|04 E\nW 05|06|07|08 E\nW 09|10|11|12 E\nW 13|-|-|- E\n  SS SS SS SS  \n\nThe exact time of the murder is a bit uncertain, but it has been narrowed down to one of the following times:\n\n\u2022 11:45 PM\n\u2022 12:00 AM\n\nAt every time the suspects and Mr. Boddy either stayed in their current room or moved to an orthogonally adjacent room (north, south, east, or west). Weapons could be moved by suspects between rooms as well.\n\nEach suspect uniquely had one of the following possible motives for killing Mr. Boddy:\n\n\u2022 Hatred\n\u2022 Revenge\n\u2022 Ambition\n\u2022 Betrayal\n\u2022 Pride\n\u2022 Jealousy\n\u2022 Greed\n\u2022 Power\n\u2022 Fear\n\u2022 Anger\n\nFor the murder to occur, the murderer and Mr. Boddy must have been alone in a room with at least one weapon at some point in the night. Any clue about Mr. Boddy's whereabouts should be read as \"Mr. Boddy (dead or alive) ...\"\n\nThe available clues are as follows:\n\n- The suspect motivated by Greed was in the Conservatory at 12:00 AM\n- Professor Plum was in the Billiard Room at 11:45 PM or Monsieur Brunette was in the Billiard Room at 11:45 PM\n- Miss Scarlet was in the Conservatory at 12:00 AM or the suspect motivated by Ambition was in the Ballroom at 11:45 PM\n- The Revolver was in the Drawing Room at 11:45 PM\n- The suspect motivated by Jealousy was in the Gazebo at 12:00 AM\n- Miss Scarlet was in the room just east of the Rope at 11:45 PM\n- The murderer was at the Fountain at 12:00 AM\n- The suspect motivated by Power was in the same room as the Candlestick at 11:45 PM\n- The suspect motivated by Betrayal was in the same room as the Revolver at 11:45 PM\n- Colonel Mustard was in the Conservatory at 11:45 PM\n- The suspect motivated by Pride moved from the Studio to the Drawing Room at 12:00 AM\n- The Horseshoe was in the room just north of the Wrench at 12:00 AM\n- The suspect motivated by Revenge was in the Courtyard at 11:45 PM or the Lead Pipe was in the Drawing Room at 12:00 AM\n- The Poison was in the Kitchen at 12:00 AM if and only if the suspect motivated by Power was in the Billiard Room at 12:00 AM\n- The suspect motivated by Jealousy was in the Billiard Room at 11:45 PM or the suspect motivated by Hatred was in the Kitchen at 11:45 PM\n- Mrs. Peacock was in the same room as the Poison at 12:00 AM\n- Madame Rose moved from the Courtyard to the Ballroom at 12:00 AM\n- The Lead Pipe was in the Carriage House at 12:00 AM\n- Miss Peach is motivated by Anger\n- Sgt. Gray was in the Drawing Room at 12:00 AM\n- The Horseshoe was in the room just south of the Knife at 12:00 AM\n- The suspect motivated by Anger was in the Gazebo at 12:00 AM\n- The Candlestick was in the room just north of Monsieur Brunette at 11:45 PM\n- Mr. Boddy was murdered at 11:45 PM\n- Mr. Green is motivated by Pride\n- The suspect motivated by Anger was in the Gazebo at 11:45 PM\n- Mrs. White and the Wrench were at the Fountain together at least once\n- The murderer and Mr. Boddy were at the Fountain together at least once\n- Miss Scarlet moved from the Ballroom to the Drawing Room at 12:00 AM\n- The suspect motivated by Ambition was in the Hall at 11:45 PM or Mrs. Peacock was in the Kitchen at 12:00 AM\n\nPlease answer the following question(s):\n\nA. Who murdered Mr. Boddy?\nB. What weapon did the murderer use?\nC. Where was the murder committed?\nD. Why did the murderer do it?\n\nAnd the following bonus question(s):\n\nE. Where was the Candlestick at 12:00 AM?\nF. Who is motivated by Jealousy?\nG. Where was the suspect motivated by Greed at 11:45 PM?\nH. Where was the suspect motivated by Hatred at 11:45 PM?\n\nFill out your final answers in the following format:\n\nA. SUSPECT\nB. WEAPON\nC. ROOM\nD. MOTIVE\nE. ROOM\nF. SUSPECT\nG. ROOM\nH. ROOM\n\nBest of luck, detective.",
+            "context": {},
+            "useCarryover": false
+          },
+          "summary": {
+            "method": "lastMsg",
+            "prompt": "",
+            "args": {},
+            "content": ""
+          },
+          "nestedChat": {
+            "message": null,
+            "reply": null
+          },
+          "prerequisites": [],
+          "condition": {
+            "conditionType": "string_llm",
+            "prompt": ""
+          },
+          "available": {
+            "type": "none",
+            "value": ""
+          },
+          "afterWork": null,
+          "silent": false,
+          "realSource": null,
+          "realTarget": null
+        }
+      }
+    ],
+    "isAsync": false,
+    "cacheSeed": null,
+    "silent": false,
+    "skipDeps": false
+  }
+}

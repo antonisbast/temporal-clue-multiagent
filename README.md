@@ -143,7 +143,7 @@ Waldiez/AG2 will read `NIM_API_KEY` from the environment at runtime.
 ### Installation
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/temporal-clue-multiagent.git
+git clone https://github.com/antonisbast/temporal-clue-multiagent.git
 cd temporal-clue-multiagent
 pip install -r requirements.txt
 ```

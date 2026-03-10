@@ -1,10 +1,10 @@
-# 🔍 Multi-Agent System for Temporal Clue
+# Multi-Agent System for Temporal Clue
 
-A multi-agent AI system built with [Waldiez Studio](https://waldiez.github.io/) and [AG2 (AutoGen v2)](https://github.com/ag2ai/ag2) to solve **Temporal Clue** murder mystery logic puzzles. The system uses 3 specialized agents in a group chat with round-robin coordination to achieve **38.0% mean accuracy** — a **+7.9% improvement** over the single-agent baseline.
+A multi-agent AI system that solves [Temporal Clue](https://github.com/bradhilton/temporal-clue) murder mystery logic puzzles using 3 specialized agents coordinated via group chat. Built with [AG2 (AutoGen v2)](https://github.com/ag2ai/ag2) and [Waldiez Studio](https://waldiez.github.io/), the system achieves **38.0% mean accuracy** — a **+7.9% improvement** over the single-agent baseline.
 
-> 📚 Developed as Assignment 2 for *Advanced Topics in Deep Learning (AIDL_B02)* at the MSc in Artificial Intelligence and Deep Learning program.
+## The Benchmark
 
----
+[Temporal Clue](https://github.com/bradhilton/temporal-clue) (by Brad Hilton) is a deductive reasoning benchmark inspired by the board game Clue, extended with temporal and spatial dimensions. Each puzzle provides suspects, weapons, rooms arranged on a grid, time intervals, motives, and a set of logical clues. The solver must determine who committed the murder, where, when, with what weapon, and why — while respecting constraints like movement adjacency and isolation requirements. Puzzles are procedurally generated using OR-Tools' CP-SAT solver, making them verifiably solvable and consistently challenging for LLMs.
 
 ## Architecture
 
@@ -22,12 +22,14 @@ A multi-agent AI system built with [Waldiez Studio](https://waldiez.github.io/) 
 | Agent | Model | Role |
 |-------|-------|------|
 | **Evidence Analyst** | `qwen2.5-7b-instruct` | Extracts structured data (suspects, rooms, grid, clues, motives) from puzzle text. Does NOT solve. |
-| **Detective** | `meta/llama-3.3-70b-instruct` | Calls `get_room_adjacencies` tool once, then performs step-by-step logical deduction: spatial reasoning, timeline construction, murder condition checking. |
-| **Format Agent** | `qwen2.5-7b-instruct` | Extracts final answers (A., B., C., ...) from the Detective's reasoning and outputs a clean Python dictionary. |
+| **Detective** | `llama-3.3-70b-instruct` | Calls `get_room_adjacencies` tool once, then performs step-by-step logical deduction: spatial reasoning, timeline construction, murder condition checking. |
+| **Format Agent** | `qwen2.5-7b-instruct` | Extracts final answers from the Detective's reasoning and outputs a clean Python dictionary. |
+
+The design separates concerns by capability: the 7B model handles structured extraction (a simpler task), while the 70B model focuses on multi-step reasoning.
 
 ### Tool: `get_room_adjacencies`
 
-Each puzzle includes an ASCII grid showing the spatial layout of rooms. Clues reference directions (e.g., *"Mrs. White was just east of the Ballroom"*), so resolving them requires knowing each room's neighbors. LLMs struggle with parsing ASCII grids reliably, so this tool **pre-computes all spatial relationships**.
+LLMs struggle to parse ASCII grids reliably. This tool pre-computes all spatial relationships so the Detective can reason about directions without interpreting raw grid layouts.
 
 **Input:**
 - `grid_rows`: Grid layout as string (e.g., `"01|02|03;04|05|06"` — semicolons separate rows, pipes separate columns)
@@ -41,7 +43,7 @@ Ballroom: north=Kitchen, south=Fountain, east=Lounge
 ...
 ```
 
-The tool includes a **leading-zero fix** — room numbers like `"01"` are stored with both `"01"` and `"1"` as keys, preventing lookup failures that previously caused several percentage points of accuracy loss.
+Includes a leading-zero normalization fix — room numbers like `"01"` are stored with both `"01"` and `"1"` as keys, preventing lookup failures that previously caused measurable accuracy loss.
 
 ---
 
@@ -54,7 +56,7 @@ Evaluated over **7 independent runs** across 10 puzzles (71 answer fields per ru
 | **Mean Accuracy** | 38.0% (±3.1% std) |
 | **Best Run** | 40.8% (29/71) |
 | **Baseline** (single agent) | 30.14% |
-| **Improvement** | **+7.9%** over baseline |
+| **Improvement** | +7.9% over baseline |
 
 ### Per-Type Accuracy
 
@@ -70,27 +72,25 @@ Evaluated over **7 independent runs** across 10 puzzles (71 answer fields per ru
 
 ## Error Analysis
 
-### Systematic Failures (consistent across all runs)
+### Systematic Failures
 
-**MOTIVE (15.7%):** Requires process-of-elimination — map all stated motives to suspects, then identify the unassigned one as the murderer's motive. The model defaults to "Greed" in 5 of 9 errors, failing to track all "motivated by" statements or skipping the final elimination step.
+**MOTIVE (15.7%):** Requires process-of-elimination — map all stated motives to suspects, then identify the unassigned one as the murderer's motive. The model defaults to "Greed" in 5 of 9 errors, failing to track all assignments or skipping the final elimination step.
 
-**SUSPECT (27.3%):** Sits at the top of the reasoning chain. Depends on correct room assignments, timeline, and murder conditions. With ~50% of room inputs already wrong, errors cascade upward. Monsieur Brunette was never identified across 3 cases — possible name-frequency bias.
+**SUSPECT (27.3%):** Sits at the top of the reasoning chain. With ~50% of room inputs already wrong, errors cascade upward through timeline and murder condition checks.
 
-### Stochastic Failures (high variance between runs)
+### Stochastic Failures
 
-**TIME (38.8% mean, 71.4% best):** Murder times are often directly stated in clues, but puzzles mention multiple timestamps. The 7B Evidence Analyst sometimes latches onto the wrong one — this varies randomly between runs.
+**TIME (38.8% mean, 71.4% best):** Murder times are often directly stated in clues, but puzzles mention multiple timestamps. The 7B Evidence Analyst sometimes latches onto the wrong one — this varies between runs.
 
-### Key Design Lessons
+### Design Decisions & Tradeoffs
 
-- **Multi-tool scaling fails in AG2 group chat** — Earlier versions used additional agents with dedicated tools (timeline builder, motive eliminator), but each tool call triggers internal loops that consumed all conversation rounds, forcing a simpler single-tool architecture.
-- **Tool calls cost 2 rounds each** — Call + response returns to the same agent. With 12 max rounds, every tool call is expensive. Single call at start was optimal.
-- **7B extracts, 70B reasons** — Separation of concerns: extraction is a simpler task suited to the smaller model, freeing the 70B for complex deduction.
-- **Round-robin is deterministic** — Always Extract → Reason → Format. Repeatable and debuggable, unlike auto-selection which adds LLM non-determinism.
+- **Single tool over multiple tools** — Earlier versions used additional agents with dedicated tools (timeline builder, motive eliminator), but each tool call triggers internal AG2 loops that consumed conversation rounds. With 12 max rounds and each tool call costing 2 rounds, a single-tool architecture proved optimal.
+- **Round-robin over auto-selection** — Always Extract → Reason → Format. Deterministic and debuggable, avoiding the additional LLM non-determinism of speaker selection.
 
-### Proposed Improvements
+### Potential Improvements
 
-1. **Dedicated Motive Elimination Tool** — Deterministically find the unassigned motive from a list of suspect-motive pairs
-2. **Movement-Possibility Matrix** — Pre-compute which rooms each suspect can physically reach at each timestep
+1. **Dedicated Motive Elimination Tool** — Deterministically resolve the unassigned motive from a list of suspect-motive pairs
+2. **Movement-Possibility Matrix** — Pre-compute reachable rooms per suspect per timestep
 3. **Answer Validation Agent** — Cross-check consistency before committing (e.g., is the murder room reachable from the suspect's previous location?)
 4. **Few-shot examples** in Detective prompt for motive reasoning
 5. **Increase max_rounds** from 12 to 15-18 for more iterative reasoning
@@ -101,44 +101,31 @@ Evaluated over **7 independent runs** across 10 puzzles (71 answer fields per ru
 
 ```
 .
-├── README.md                              # This file
-├── Clue_v5.waldiez                        # Waldiez workflow definition (required deliverable)
+├── README.md
+├── Clue_v5.waldiez                        # Waldiez workflow definition
 ├── bench_agentic_multi.ipynb              # Evaluation notebook with metrics & error analysis
 ├── error_analysis.xlsx                    # Detailed error analysis (5 sheets)
 ├── requirements.txt                       # Python dependencies
-├── train_with_baselines.csv               # Dataset with baseline answers (10 puzzles)
+├── train_with_baselines.csv               # 10 puzzles with baseline answers & ground truth
 └── docs/
     └── architecture.mermaid               # Architecture diagram source
 ```
 
-### File Descriptions
-
 | File | Purpose |
 |------|---------|
 | `Clue_v5.waldiez` | Full workflow definition — agent prompts, tool code, model configs, group chat settings. Open with [Waldiez Studio](https://waldiez.github.io/). |
-| `bench_agentic_multi.ipynb` | Runs the workflow on all 10 puzzles (7 runs), computes accuracy metrics, includes per-type and per-case analysis. |
-| `error_analysis.xlsx` | 5 sheets: All Fields, By Case, By Type, Errors Only (with error categories & analysis notes), Run Summary. |
+| `bench_agentic_multi.ipynb` | Runs the workflow on all 10 puzzles (7 runs), computes accuracy metrics, per-type and per-case analysis. |
+| `error_analysis.xlsx` | 5 sheets: All Fields, By Case, By Type, Errors Only (with error categories), Run Summary. |
 | `train_with_baselines.csv` | 10 Temporal Clue puzzles with baseline single-agent answers and ground truth. |
 
 ---
 
-## Setup & Reproduction
+## Setup
 
 ### Prerequisites
 
 - Python 3.10+
 - [NVIDIA NIM API key](https://build.nvidia.com/) (free tier available)
-- [Waldiez](https://github.com/waldiez/waldiez) (`pip install waldiez`)
-
-### API key handling (important)
-
-For security, the NVIDIA NIM API key is **not** stored in [Clue_v5.waldiez](Clue_v5.waldiez). Set it in your environment before running the workflow or notebook:
-
-```bash
-export NIM_API_KEY="your-nvidia-nim-api-key"
-```
-
-Waldiez/AG2 will read `NIM_API_KEY` from the environment at runtime.
 
 ### Installation
 
@@ -148,42 +135,36 @@ cd temporal-clue-multiagent
 pip install -r requirements.txt
 ```
 
-### Set your API key
+### API Key
+
+The NVIDIA NIM API key is not stored in the workflow file. Set it in your environment before running:
 
 ```bash
 export NIM_API_KEY="your-nvidia-nim-api-key"
 ```
 
-### Run the evaluation
+### Run the Evaluation
 
 ```bash
-jupyter notebook bench_agentic_multi_Bastoulis.ipynb
+jupyter notebook bench_agentic_multi.ipynb
 ```
 
-### Open the workflow in Waldiez Studio
+### View the Workflow
 
-Visit [waldiez.github.io](https://waldiez.github.io/) and import `Clue_v5.waldiez` to view/edit the agent workflow visually.
+Visit [waldiez.github.io](https://waldiez.github.io/) and import `Clue_v5.waldiez` to view or edit the agent workflow visually.
 
 ---
 
 ## Tech Stack
 
-- **[Waldiez Studio](https://waldiez.github.io/)** — Visual workflow design for multi-agent systems
 - **[AG2 (AutoGen v2)](https://github.com/ag2ai/ag2)** — Multi-agent conversation framework
+- **[Waldiez Studio](https://waldiez.github.io/)** — Visual workflow design for multi-agent systems
 - **[NVIDIA NIM](https://build.nvidia.com/)** — Model hosting API
   - `qwen/qwen2.5-7b-instruct` — Evidence Analyst & Format Agent
   - `meta/llama-3.3-70b-instruct` — Detective (with tool access)
-- **Python** — Evaluation, metrics, data analysis
-
----
-
-## Acknowledgments
-
-Assignment designed by **Panagiotis Kasnesis** for the *Advanced Topics in Deep Learning (AIDL_B02)* course.  
-Temporal Clue puzzle dataset from [ounospanas/AIDL_B02](https://github.com/ounospanas/AIDL_B02).
 
 ---
 
 ## License
 
-This project is part of an academic assignment. Code and analysis are provided for educational purposes.
+MIT
